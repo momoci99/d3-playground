@@ -1,0 +1,14 @@
+[
+  { "category": "Jan", "value": 65 },
+  { "category": "Feb", "value": 59 },
+  { "category": "Mar", "value": 80 },
+  { "category": "Apr", "value": 81 },
+  { "category": "May", "value": 56 },
+  { "category": "Jun", "value": 55 },
+  { "category": "Jul", "value": 72 },
+  { "category": "Aug", "value": 91 },
+  { "category": "Sep", "value": 84 },
+  { "category": "Oct", "value": 64 },
+  { "category": "Nov", "value": 70 },
+  { "category": "Dec", "value": 88 }
+]
