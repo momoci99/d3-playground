@@ -1,0 +1,35 @@
+{
+  "nodes": [
+    { "name": "Organic Search" },
+    { "name": "Social Media" },
+    { "name": "Direct" },
+    { "name": "Referral" },
+    { "name": "Landing Page" },
+    { "name": "Blog" },
+    { "name": "Product Page" },
+    { "name": "Sign Up" },
+    { "name": "Free Trial" },
+    { "name": "Purchase" },
+    { "name": "Bounce" }
+  ],
+  "links": [
+    { "source": 0, "target": 4, "value": 40 },
+    { "source": 0, "target": 5, "value": 25 },
+    { "source": 1, "target": 4, "value": 30 },
+    { "source": 1, "target": 5, "value": 15 },
+    { "source": 2, "target": 6, "value": 35 },
+    { "source": 3, "target": 5, "value": 20 },
+    { "source": 3, "target": 6, "value": 10 },
+    { "source": 4, "target": 6, "value": 45 },
+    { "source": 4, "target": 10, "value": 25 },
+    { "source": 5, "target": 6, "value": 35 },
+    { "source": 5, "target": 10, "value": 25 },
+    { "source": 6, "target": 7, "value": 60 },
+    { "source": 6, "target": 8, "value": 40 },
+    { "source": 6, "target": 10, "value": 25 },
+    { "source": 7, "target": 9, "value": 35 },
+    { "source": 7, "target": 10, "value": 25 },
+    { "source": 8, "target": 9, "value": 30 },
+    { "source": 8, "target": 10, "value": 10 }
+  ]
+}

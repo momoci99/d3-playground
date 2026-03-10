@@ -1,0 +1,41 @@
+{
+  "name": "Tech Stack",
+  "children": [
+    {
+      "name": "Frontend",
+      "children": [
+        { "name": "React", "value": 180 },
+        { "name": "Vue", "value": 120 },
+        { "name": "Angular", "value": 90 },
+        { "name": "Svelte", "value": 60 }
+      ]
+    },
+    {
+      "name": "Backend",
+      "children": [
+        { "name": "Node.js", "value": 150 },
+        { "name": "Python", "value": 130 },
+        { "name": "Go", "value": 80 },
+        { "name": "Rust", "value": 50 }
+      ]
+    },
+    {
+      "name": "Database",
+      "children": [
+        { "name": "PostgreSQL", "value": 140 },
+        { "name": "MongoDB", "value": 100 },
+        { "name": "Redis", "value": 70 },
+        { "name": "SQLite", "value": 40 }
+      ]
+    },
+    {
+      "name": "DevOps",
+      "children": [
+        { "name": "Docker", "value": 160 },
+        { "name": "Kubernetes", "value": 110 },
+        { "name": "Terraform", "value": 65 },
+        { "name": "Ansible", "value": 35 }
+      ]
+    }
+  ]
+}
